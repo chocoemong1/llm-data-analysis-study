@@ -1,0 +1,2 @@
+question,provider,collection_enabled,scope,join_key
+월별 휴일 수와 완료 주문 상세 금액의 관계,경기도 용인시,False,공식 CSV 첨부 파일 1개,order_month

@@ -1,0 +1,2 @@
+# The source uses CP949 and CRLF. Keep its exact bytes for SHA-256 verification.
+*.csv -text -diff
