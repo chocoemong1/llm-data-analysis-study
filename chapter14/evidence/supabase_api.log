@@ -1,0 +1,8 @@
+PASS regions: read enabled; no rows loaded (200)
+PASS tourism_demand: read enabled; no rows loaded (200)
+PASS naver_trend: read enabled; no rows loaded (200)
+PASS local_places: read enabled; no rows loaded (200)
+PASS ai_region_analysis: read enabled; no rows loaded (200)
+PASS raw_api_data: public read denied (401)
+PASS collection_runs: public read denied (401)
+PASS Next.js: hosted Supabase connection and empty states verified (HTTP 200)

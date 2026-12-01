@@ -33,6 +33,10 @@ Windows에서는 [run_pipeline.bat](run_pipeline.bat)을 작업 스케줄러에 
 3. `chapter14/dashboard`의 [환경변수 예시](dashboard/.env.example)대로 설정합니다. Publishable Key로 정제 테이블만 조회합니다. NAVER Maps 웹 서비스 URL 허용 목록에는 사용하는 로컬 및 Vercel 도메인을 각각 등록합니다.
 4. Vercel에 이 저장소를 연결할 때 Root Directory를 `chapter14/dashboard`로 선택합니다. 환경변수 입력 후 Preview에서 데이터·지도·Marker·차트를 확인합니다. CLI로 확인할 경우 같은 프로젝트에 `vercel link`를 실행하고 `vercel deploy`로 Preview를 먼저 확인합니다. 검증 완료 후 `vercel deploy --prod`를 사용할 수 있습니다.
 
-로컬 검증은 Supabase와 같은 역할을 만든 격리 PostgreSQL 18에서 실행했습니다. [DB 검증 스크립트](validate_database.py)는 새 실습용 DB에서만 실행합니다. Supabase 설정 없이 Next.js를 실행하면 검증된 합성 데이터, 좌표 배치, 차트가 표시됩니다. NAVER Maps와 저장된 AI 요약의 실서비스 화면은 해당 연결 후 확인합니다.
+로컬 검증은 Supabase와 같은 역할을 만든 격리 PostgreSQL 18에서 실행했습니다. [DB 검증 스크립트](validate_database.py)는 새 실습용 DB에서만 실행합니다. Supabase 설정 없이 Next.js를 실행하면 합성 데이터, 좌표 배치, 차트가 표시됩니다.
+
+2026-12-01 무료 Supabase 프로젝트에 스키마를 적용했습니다. 호스팅 DB에서 합성 테스트 배치를 처리해 관심도 40건, 관광 지표 26건, 장소 3건과 오류 배치의 원자적 롤백을 확인했습니다. 테스트 트랜잭션을 되돌린 뒤 원문 테이블은 0행이었고, 7개 테이블의 RLS 활성화와 공용 조회 제한을 확인했습니다. 로컬 Next.js에서 호스팅 DB를 읽어 빈 데이터 상태를 표시했습니다. [Data API 검증 로그](evidence/supabase_api.log)
+
+실제 NAVER·관광 API 수집, Make 발송, NAVER Maps 인증 및 Vercel Preview 검증은 계정 설정 후 진행합니다.
 
 [Python 결과 PDF](evidence/tourism_trend_report.pdf) · [Next.js 브라우저 화면](images/dashboard_desktop.png) · [DB 테스트 로그](evidence/database.log)
