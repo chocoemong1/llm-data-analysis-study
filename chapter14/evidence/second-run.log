@@ -1,0 +1,2 @@
+PIPELINE SUCCESS | SYNTHETIC_DEMO_ONLY | trend=40 | regions=26 | places=3
+OUTPUT RELOAD PASS | sources verified | LLM SKIPPED

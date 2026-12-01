@@ -1,0 +1,568 @@
+{
+  "regions": [
+    {
+      "region_code": "11",
+      "name": "서울특별시"
+    },
+    {
+      "region_code": "11110",
+      "name": "종로구"
+    },
+    {
+      "region_code": "11140",
+      "name": "중구"
+    },
+    {
+      "region_code": "11170",
+      "name": "용산구"
+    },
+    {
+      "region_code": "11200",
+      "name": "성동구"
+    },
+    {
+      "region_code": "11215",
+      "name": "광진구"
+    },
+    {
+      "region_code": "11230",
+      "name": "동대문구"
+    },
+    {
+      "region_code": "11260",
+      "name": "중랑구"
+    },
+    {
+      "region_code": "11290",
+      "name": "성북구"
+    },
+    {
+      "region_code": "11305",
+      "name": "강북구"
+    },
+    {
+      "region_code": "11320",
+      "name": "도봉구"
+    },
+    {
+      "region_code": "11350",
+      "name": "노원구"
+    },
+    {
+      "region_code": "11380",
+      "name": "은평구"
+    },
+    {
+      "region_code": "11410",
+      "name": "서대문구"
+    },
+    {
+      "region_code": "11440",
+      "name": "마포구"
+    },
+    {
+      "region_code": "11470",
+      "name": "양천구"
+    },
+    {
+      "region_code": "11500",
+      "name": "강서구"
+    },
+    {
+      "region_code": "11530",
+      "name": "구로구"
+    },
+    {
+      "region_code": "11545",
+      "name": "금천구"
+    },
+    {
+      "region_code": "11560",
+      "name": "영등포구"
+    },
+    {
+      "region_code": "11590",
+      "name": "동작구"
+    },
+    {
+      "region_code": "11620",
+      "name": "관악구"
+    },
+    {
+      "region_code": "11650",
+      "name": "서초구"
+    },
+    {
+      "region_code": "11680",
+      "name": "강남구"
+    },
+    {
+      "region_code": "11710",
+      "name": "송파구"
+    },
+    {
+      "region_code": "11740",
+      "name": "강동구"
+    }
+  ],
+  "tourism_demand": [
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11",
+      "stay_strength": 45,
+      "consumption_strength": 50,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11110",
+      "stay_strength": 42,
+      "consumption_strength": 47,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11140",
+      "stay_strength": 55,
+      "consumption_strength": 60,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11170",
+      "stay_strength": 68,
+      "consumption_strength": 73,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11200",
+      "stay_strength": 81,
+      "consumption_strength": 86,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11215",
+      "stay_strength": 48,
+      "consumption_strength": 53,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11230",
+      "stay_strength": 61,
+      "consumption_strength": 66,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11260",
+      "stay_strength": 74,
+      "consumption_strength": 79,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11290",
+      "stay_strength": 87,
+      "consumption_strength": 92,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11305",
+      "stay_strength": 54,
+      "consumption_strength": 59,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11320",
+      "stay_strength": 67,
+      "consumption_strength": 72,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11350",
+      "stay_strength": 80,
+      "consumption_strength": 85,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11380",
+      "stay_strength": 47,
+      "consumption_strength": 52,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11410",
+      "stay_strength": 60,
+      "consumption_strength": 65,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11440",
+      "stay_strength": 73,
+      "consumption_strength": 78,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11470",
+      "stay_strength": 86,
+      "consumption_strength": 91,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11500",
+      "stay_strength": 53,
+      "consumption_strength": 58,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11530",
+      "stay_strength": 66,
+      "consumption_strength": 71,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11545",
+      "stay_strength": 79,
+      "consumption_strength": 84,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11560",
+      "stay_strength": 46,
+      "consumption_strength": 51,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11590",
+      "stay_strength": 59,
+      "consumption_strength": 64,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11620",
+      "stay_strength": 72,
+      "consumption_strength": 77,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11650",
+      "stay_strength": 85,
+      "consumption_strength": 90,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11680",
+      "stay_strength": 52,
+      "consumption_strength": 57,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11710",
+      "stay_strength": 65,
+      "consumption_strength": 70,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "region_code": "11740",
+      "stay_strength": 78,
+      "consumption_strength": 83,
+      "raw_id": 2
+    }
+  ],
+  "naver_trend": [
+    {
+      "reference_date": "2025-01-01",
+      "keyword": "맛집",
+      "ratio": 43,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-01-01",
+      "keyword": "여행",
+      "ratio": 40,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-01-01",
+      "keyword": "축제",
+      "ratio": 41,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-01-01",
+      "keyword": "캠핑",
+      "ratio": 42,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-02-01",
+      "keyword": "맛집",
+      "ratio": 51,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-02-01",
+      "keyword": "여행",
+      "ratio": 45,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-02-01",
+      "keyword": "축제",
+      "ratio": 47,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-02-01",
+      "keyword": "캠핑",
+      "ratio": 49,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-03-01",
+      "keyword": "맛집",
+      "ratio": 59,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-03-01",
+      "keyword": "여행",
+      "ratio": 50,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-03-01",
+      "keyword": "축제",
+      "ratio": 53,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-03-01",
+      "keyword": "캠핑",
+      "ratio": 56,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-04-01",
+      "keyword": "맛집",
+      "ratio": 67,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-04-01",
+      "keyword": "여행",
+      "ratio": 55,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-04-01",
+      "keyword": "축제",
+      "ratio": 59,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-04-01",
+      "keyword": "캠핑",
+      "ratio": 63,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-05-01",
+      "keyword": "맛집",
+      "ratio": 75,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-05-01",
+      "keyword": "여행",
+      "ratio": 60,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-05-01",
+      "keyword": "축제",
+      "ratio": 65,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-05-01",
+      "keyword": "캠핑",
+      "ratio": 70,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-06-01",
+      "keyword": "맛집",
+      "ratio": 83,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-06-01",
+      "keyword": "여행",
+      "ratio": 65,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-06-01",
+      "keyword": "축제",
+      "ratio": 71,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-06-01",
+      "keyword": "캠핑",
+      "ratio": 77,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-07-01",
+      "keyword": "맛집",
+      "ratio": 42,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-07-01",
+      "keyword": "여행",
+      "ratio": 70,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-07-01",
+      "keyword": "축제",
+      "ratio": 77,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-07-01",
+      "keyword": "캠핑",
+      "ratio": 35,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "keyword": "맛집",
+      "ratio": 50,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "keyword": "여행",
+      "ratio": 75,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "keyword": "축제",
+      "ratio": 83,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-08-01",
+      "keyword": "캠핑",
+      "ratio": 42,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-09-01",
+      "keyword": "맛집",
+      "ratio": 58,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-09-01",
+      "keyword": "여행",
+      "ratio": 80,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-09-01",
+      "keyword": "축제",
+      "ratio": 40,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-09-01",
+      "keyword": "캠핑",
+      "ratio": 49,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "맛집",
+      "ratio": 66,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "여행",
+      "ratio": 100,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "축제",
+      "ratio": 46,
+      "raw_id": 2
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "캠핑",
+      "ratio": 56,
+      "raw_id": 2
+    }
+  ],
+  "local_places": [
+    {
+      "place_key": "71d9b9ed940ea1b4c07359fdcf15e0f1",
+      "region_code": "11",
+      "name": "데모 역사 산책로",
+      "category": "역사",
+      "address": "데모 좌표 B",
+      "latitude": 37.563,
+      "longitude": 126.991,
+      "raw_id": 2
+    },
+    {
+      "place_key": "c066e1adc37795ab4bb921e7a17c0ef9",
+      "region_code": "11",
+      "name": "데모 전망대",
+      "category": "관광지",
+      "address": "데모 좌표 A",
+      "latitude": 37.575,
+      "longitude": 126.976,
+      "raw_id": 2
+    },
+    {
+      "place_key": "bb87e759d4f211b6767ede6f6ed65e7b",
+      "region_code": "11",
+      "name": "데모 휴식 공원",
+      "category": "공원",
+      "address": "데모 좌표 C",
+      "latitude": 37.549,
+      "longitude": 127.015,
+      "raw_id": 2
+    }
+  ],
+  "ai_region_analysis": [],
+  "mode": "SYNTHETIC_DEMO_ONLY"
+}

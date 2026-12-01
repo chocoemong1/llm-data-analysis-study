@@ -1,0 +1,6 @@
+SEED IMPORT PASS | 26 tourism rows, 3 place rows
+TRIGGER PASS | PROCESSED | 40 trend points, 26 complete region pairs, 3 markers
+RETRY PASS | 2 raw snapshots, stable normalized keys and row counts
+ROLLBACK PASS | malformed Local batch ERROR, earlier results preserved
+JOIN GUARD PASS | mismatched reference months rejected
+READ POLICY PASS | anon reads normalized data only, mutation and raw read denied

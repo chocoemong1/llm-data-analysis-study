@@ -1,0 +1,51 @@
+{
+  "mode": "SYNTHETIC_DEMO_ONLY",
+  "reference_month": "2025-08",
+  "regions": 26,
+  "representative_places": 3,
+  "stay": {
+    "region_code": "11290",
+    "stay_strength": 87.0
+  },
+  "consumption": {
+    "region_code": "11290",
+    "consumption_strength": 92.0
+  },
+  "trend_latest": [
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "여행",
+      "ratio": 100.0,
+      "previous_ratio": 80.0,
+      "change_points": 20.0
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "맛집",
+      "ratio": 66.0,
+      "previous_ratio": 58.0,
+      "change_points": 8.0
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "캠핑",
+      "ratio": 56.0,
+      "previous_ratio": 49.0,
+      "change_points": 7.0
+    },
+    {
+      "reference_date": "2025-10-01",
+      "keyword": "축제",
+      "ratio": 46.0,
+      "previous_ratio": 40.0,
+      "change_points": 6.0
+    }
+  ],
+  "input_sha256": {
+    "trend": "7b598a4274d0f55b51bf461258c9beac2f7ea749e1662803f5f3a39f603ad840",
+    "stay": "bc3ce873416a01803de02b27dbd29203c3541f8fc78fb2fc8b7b7cd8afd047bb",
+    "consumption": "42665d7969d191ebe31b79c9434e1af120c35fa6b5b7c6c8d398e2a2073a4fdf",
+    "local": "25491cd7ddc38cc955099424ceb67490d1e6d45c501ce8e46bde58a602c72481"
+  },
+  "llm_status": "SKIPPED"
+}
